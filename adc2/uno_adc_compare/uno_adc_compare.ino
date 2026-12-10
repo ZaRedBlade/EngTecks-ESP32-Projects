@@ -15,12 +15,12 @@
   Uno can fail on an ESP32 with Wi-Fi turned on.
 */
 
-const int PIN_A0 = A0;
-const int PIN_A1 = A1;
+const int SIGNAL_PIN_A0 = A0;
+const int SIGNAL_PIN_A1 = A1;
 
 void report(const char *when) {
-  int a0 = analogRead(PIN_A0);
-  int a1 = analogRead(PIN_A1);
+  int a0 = analogRead(SIGNAL_PIN_A0);
+  int a1 = analogRead(SIGNAL_PIN_A1);
   Serial.print(when);
   Serial.print("  A0 = ");
   Serial.print(a0);
